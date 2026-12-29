@@ -55,6 +55,12 @@ flowchart LR
 - **Testing:** more than 1,400 automated tests across the backend and the web app
 - **Continuous integration:** style, types, tests, build and a scan for leaked secrets are checked on every pull request
 
+## Hosting
+
+I started with Render in Frankfurt, Germany, then compared it with AWS, which has regions in both São Paulo and the European Union.
+
+For the launch I chose **AWS in São Paulo**: closer to the users, so faster for them, with data kept in Brazil and room to grow into Europe later.
+
 ## Screens
 
 All names and records below are invented.
