@@ -59,19 +59,95 @@ flowchart LR
 
 All names and records below are invented.
 
+[Sign in](#sign-in) · [Dashboard](#dashboard) · [Clients](#clients) · [Client folder](#client-folder) · [Documents](#documents) · [Cases](#cases) · [Inside a case](#inside-a-case) · [Deadlines](#deadlines) · [Calendar](#calendar) · [Tasks](#tasks) · [Electronic signatures](#electronic-signatures) · [Finance](#finance) · [Reports](#reports) · [Team access](#team-access) · [Built-in assistant](#built-in-assistant)
+
 ### Sign in
+
 ![Sign in](screenshots/01-sign-in.png)
 
+### Dashboard
+
+The day at a glance: next 30 days, key numbers and the nearest deadlines.
+
+![Dashboard](screenshots/02-dashboard.png)
+
+### Clients
+
+Everyone in alphabetical order, with search and filters.
+
+![Clients](screenshots/06-clients.png)
+
+### Client folder
+
+One place for the history, cases, documents and signatures of each client.
+
+![Client folder](screenshots/07-client-folder.png)
+
+### Documents
+
+What was handed in and what is still missing.
+
+![Documents](screenshots/08-documents.png)
+
 ### Cases
+
 Grouped by area, with new court publications flagged until someone reviews them.
+
 ![Cases](screenshots/03-cases.png)
 
+### Inside a case
+
+A publication can become a deadline or a task in one click.
+
+![Inside a case](screenshots/09-case.png)
+
 ### Deadlines
+
 Live countdowns, with the nearest one first.
+
 ![Deadlines](screenshots/05-deadlines.png)
 
 ### Calendar
+
+Tasks, meetings and hearings together, each with its own colour.
+
 ![Calendar](screenshots/04-calendar.png)
+
+### Tasks
+
+A board where work is dragged from one stage to the next.
+
+![Tasks](screenshots/10-tasks.png)
+
+### Electronic signatures
+
+A guided flow, from choosing the document to sending it.
+
+![Electronic signatures](screenshots/11-signatures.png)
+
+### Finance
+
+Amounts stay hidden until access is confirmed.
+
+![Finance](screenshots/12-finance.png)
+
+### Reports
+
+Plain questions, answered with numbers and charts.
+
+![Reports](screenshots/13-reports.png)
+
+### Team access
+
+What each person can open, area by area.
+
+![Team access](screenshots/14-team-access.png)
+
+### Built-in assistant
+
+Questions about the calendar, tasks and cases, written in everyday words.
+
+![Built-in assistant](screenshots/15-assistant.png)
 
 ## Contact
 
